@@ -11,11 +11,9 @@ Atuo na evolução de aplicações web, da implementação de interfaces à inve
 - **Engenharia:** investigação de falhas, testes, integração de sistemas e versionamento com Git.
 - **Projetos independentes:** Python, automação e processamento de dados.
 
-## Projetos públicos
+## Amostra pública
 
 - [Apresentação interativa](https://github.com/MiqueiasSouzaRodrigues/LandingPage-Apresentacao-Miqueias) — projeto de interface com React e TypeScript.
-- [Landing page de CS2](https://github.com/MiqueiasSouzaRodrigues/LandingPage-CS2) — exploração de desenvolvimento frontend.
-- [Engenharia de software com IA aplicada](https://github.com/MiqueiasSouzaRodrigues/engenharia-de-software-com-ia-aplicada) — repositório de estudos e experimentos.
 
 ## Contato
 
